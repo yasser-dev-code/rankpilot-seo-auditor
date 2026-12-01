@@ -221,3 +221,17 @@ python web/manage.py migrate
 ---
 
 RankPilot — projet portfolio par Yasser · Construit avec Python, Django et soin.
+
+## Licence
+
+[![Licence : AGPL v3](https://img.shields.io/badge/Licence-AGPL--3.0--only-blue.svg)](LICENSE)
+[![Licence commerciale disponible](https://img.shields.io/badge/Licence%20commerciale-Sur%20demande-0A66C2.svg)](COMMERCIAL_LICENSE.md)
+
+Ce projet propose deux voies de licence :
+
+- **Open source :** le code original du projet est disponible sous [GNU Affero General Public License v3.0 uniquement](LICENSE). L'usage commercial est permis sous AGPL si ses obligations sont respectées, notamment la mise à disposition du code source aux utilisateurs via le réseau lorsqu'elle s'applique.
+- **Conditions commerciales alternatives :** des conditions négociées séparément peuvent être proposées pour les intégrations propriétaires, modifications fermées, redistributions, services et déploiements d'entreprise, offres en marque blanche, personnalisation, développements sur mesure, maintenance ou support. Consultez [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md).
+
+Une licence commerciale n'est jamais automatique et une demande ne confère aucun droit. Les droits alternatifs n'existent qu'après signature d'un accord écrit distinct par Yasser Oussahel et le client. Les composants tiers restent soumis à leurs propres conditions ; consultez [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [COPYRIGHT.md](COPYRIGHT.md) et [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Demandes commerciales : [GitHub](https://github.com/yasser-dev-code) · [LinkedIn](https://www.linkedin.com/in/yasser-oussahel-b31127447/) · [Portfolio](https://yasser-dev-code.github.io/Portfolio/)

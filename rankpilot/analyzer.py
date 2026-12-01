@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Yasser Oussahel
+# SPDX-License-Identifier: AGPL-3.0-only
+
 """Audit orchestration: download the page and run all seven SEO checks."""
 
 from __future__ import annotations

@@ -221,3 +221,45 @@ Current status: **81 tests passing** (56 engine/CLI, 25 Django), `manage.py chec
 ---
 
 RankPilot — portfolio project by Yasser · Built with Python, Django and care.
+
+## Licensing
+
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL--3.0--only-blue.svg)](LICENSE)
+[![Commercial license available](https://img.shields.io/badge/Commercial%20license-Available%20on%20request-0A66C2.svg)](COMMERCIAL_LICENSE.md)
+
+This project offers two licensing paths:
+
+- **Open source:** the original project code is available under the [GNU Affero General Public License v3.0 only](LICENSE). Commercial use is allowed under the AGPL when its conditions are met, including the network-source obligation where applicable.
+- **Alternative commercial terms:** separately negotiated terms may be available for proprietary integrations, closed-source modifications, redistribution, white-labeling, custom development, deployment, maintenance or support. See [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md).
+
+A commercial license is not automatic and no rights are granted by an inquiry. Alternative rights exist only in a separate written agreement signed by Yasser Oussahel and the customer. Third-party components remain under their own terms; review [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [COPYRIGHT.md](COPYRIGHT.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Commercial inquiries: [GitHub](https://github.com/yasser-dev-code) · [LinkedIn](https://www.linkedin.com/in/yasser-oussahel-b31127447/) · [Portfolio](https://yasser-dev-code.github.io/Portfolio/)
+
+## Licensing
+
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL--3.0--only-blue.svg)](LICENSE)
+[![Commercial license available](https://img.shields.io/badge/Commercial%20license-Available%20on%20request-0A66C2.svg)](COMMERCIAL_LICENSE.md)
+
+This project offers two licensing paths:
+
+- **Open source:** the original project code is available under the [GNU Affero General Public License v3.0 only](LICENSE). Commercial use is allowed under the AGPL when its conditions are met, including the network-source obligation where applicable.
+- **Alternative commercial terms:** separately negotiated terms may be available for proprietary integrations, closed-source modifications, redistribution, white-labeling, custom development, deployment, maintenance or support. See [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md).
+
+A commercial license is not automatic and no rights are granted by an inquiry. Alternative rights exist only in a separate written agreement signed by Yasser Oussahel and the customer. Third-party components remain under their own terms; review [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [COPYRIGHT.md](COPYRIGHT.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Commercial inquiries: [GitHub](https://github.com/yasser-dev-code) · [LinkedIn](https://www.linkedin.com/in/yasser-oussahel-b31127447/) · [Portfolio](https://yasser-dev-code.github.io/Portfolio/)
+
+## Licensing
+
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL--3.0--only-blue.svg)](LICENSE)
+[![Commercial license available](https://img.shields.io/badge/Commercial%20license-Available%20on%20request-0A66C2.svg)](COMMERCIAL_LICENSE.md)
+
+This project offers two licensing paths:
+
+- **Open source:** the original project code is available under the [GNU Affero General Public License v3.0 only](LICENSE). Commercial use is allowed under the AGPL when its conditions are met, including the network-source obligation where applicable.
+- **Alternative commercial terms:** separately negotiated terms may be available for proprietary integrations, closed-source modifications, redistribution, enterprise deployments, white-labeling, customization, custom development, maintenance or support. See [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md).
+
+A commercial license is not automatic and no rights are granted by an inquiry. Alternative rights exist only in a separate written agreement signed by Yasser Oussahel and the customer. Third-party components remain under their own terms; review [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [COPYRIGHT.md](COPYRIGHT.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Commercial inquiries: [GitHub](https://github.com/yasser-dev-code) · [LinkedIn](https://www.linkedin.com/in/yasser-oussahel-b31127447/) · [Portfolio](https://yasser-dev-code.github.io/Portfolio/)
